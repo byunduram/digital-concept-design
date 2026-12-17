@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>디지털컨셉디자인 2026 학생 작품</title>
+<meta name="description" content="인하대학교 디지털컨셉디자인 2026년 학생 작품을 준비하고 있습니다.">
+<meta name="theme-color" content="#EFF1F3">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<style>
+:root{--bg:#EFF1F3;--ink:#15171C;--sub:#5A606B;--point:#FF4F1F}
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:32px 20px 24px;background:var(--bg);color:var(--ink);font-family:Pretendard,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;letter-spacing:-.02em;word-break:keep-all}
+h1{font-size:28px;line-height:1.3;font-weight:700}
+.info{margin-top:14px}
+.info p{font-size:16px;line-height:1.5;font-weight:700}
+.info .by{margin-top:2px;font-size:14px;font-weight:500;color:var(--sub)}
+.year{display:grid;grid-template-columns:repeat(2,43.43%);justify-content:space-between;row-gap:38px;width:100%;max-width:440px;margin:0 auto}
+.d{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.d i,.d b{display:block;aspect-ratio:48/60}
+.d i{border-radius:9px;background:var(--ink)}
+.d .p{background:var(--point)}
+@media(min-width:720px){
+  body{padding:clamp(32px,5.5vw,80px)}
+  header{display:flex;justify-content:space-between;gap:32px}
+  h1{font-size:clamp(30px,2.8vw,40px)}
+  .info{margin-top:0}
+  .info p{font-size:clamp(17px,1.4vw,20px)}
+  .info .by{margin-top:8px;font-size:16px}
+  .year{grid-template-columns:repeat(4,22.19%);flex:1;min-height:400px;max-height:56vw;max-width:none;margin:0}
+  .d{gap:clamp(5px,.7vw,10px);grid-template-rows:repeat(5,1fr)}
+  .d i,.d b{aspect-ratio:auto}
+  .d i{border-radius:clamp(7px,1vw,14px)}
+}
+</style></head>
+<body>
+  <header>
+    <h1>디지털컨셉디자인<br>학생 작품</h1>
+    <div class="info"><p>2026년 작품을 준비하고 있습니다.</p><p class="by">인하대학교 변두람 교수</p></div>
+  </header>
+  <div class="year" role="img" aria-label="2026">
+    <div class="d"><i></i><i></i><i></i><b></b><b></b><i></i><i></i><i></i><i class="p"></i><i></i><b></b><b></b><i></i><i></i><i></i></div>
+    <div class="d"><i></i><i></i><i></i><i class="p"></i><b></b><i></i><i></i><b></b><i></i><i></i><b></b><i></i><i></i><i></i><i></i></div>
+    <div class="d"><i></i><i></i><i></i><b></b><b></b><i></i><i></i><i></i><i></i><i></i><b></b><b></b><i></i><i></i><i></i></div>
+    <div class="d"><i></i><i></i><i></i><i></i><b></b><b></b><i></i><i></i><i class="p"></i><i></i><b></b><i></i><i></i><i></i><i></i></div>
+  </div>
+</body></html>
